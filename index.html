@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,">
+<title>Tejashiva Mekapothula — Senior Cloud DevOps & AI Platform Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --bg2:#f6f7fb; --card:#ffffff; --text:#0f172a; --muted:#475569; --line:#e2e8f0;
+  --azure:#0078D4; --azure-bg:#e6f2fb; --aws:#FF9900; --aws-dark:#c77400; --aws-bg:#fff3e0;
+  --cicd:#009688; --cicd-bg:#e0f2f1; --k8s:#326CE5; --k8s-bg:#e8effe; --ai:#7c3aed; --ai-bg:#ede9fe;
+  --sre:#e11d48; --sre-bg:#ffe4e6; --gold:#d97706; --gold-bg:#fef3c7; --green:#059669; --green-bg:#d1fae5;
+  --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0b1220; --bg2:#0f172a; --card:#111c33; --text:#f1f5f9; --muted:#94a3b8; --line:#1e293b;
+  --azure-bg:#0c2a44; --aws-bg:#3a2403; --cicd-bg:#06302c; --k8s-bg:#16294f; --ai-bg:#2e1065; --sre-bg:#3f0f1d; --gold-bg:#451a03; --green-bg:#052e22; }
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{font-family:Sora,sans-serif;font-weight:800;font-size:18px;letter-spacing:-.02em}
+.logo span{color:var(--azure)} .logo i{font-style:normal;color:var(--aws)}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{text-decoration:none;font-weight:700;font-size:13.5px;padding:10px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--bg2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:999px;font-weight:800;text-decoration:none;font-size:15px;border:2px solid transparent;cursor:pointer}
+.btn-primary{background:#0f172a;color:#fff} @media(prefers-color-scheme:dark){.btn-primary{background:#fff;color:#0f172a}}
+.btn-azure{background:var(--azure);color:#fff} .btn-aws{background:var(--aws);color:#111} .btn-outline{background:transparent;border-color:var(--line);color:var(--text)}
+.hero{padding:44px 0 28px;background:radial-gradient(600px 300px at 10% 0%, #dbeafe 0%, transparent 60%),radial-gradient(600px 300px at 90% 10%, #ffedd5 0%, transparent 60%),radial-gradient(500px 260px at 50% 100%, #ede9fe 0%, transparent 60%), var(--bg)}
+@media(prefers-color-scheme:dark){.hero{background:radial-gradient(600px 300px at 10% 0%, #172554 0%, transparent 60%),radial-gradient(600px 300px at 90% 10%, #431407 0%, transparent 60%), var(--bg)}}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);padding:7px 12px;border-radius:999px;font-size:13px;font-weight:800}
+.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 5px #22c55e22}
+h1{font-family:Sora,sans-serif;font-size:clamp(38px,6vw,64px);line-height:.95;letter-spacing:-.04em;margin:18px 0 10px}
+h1 .blue{color:var(--azure)} h1 .orange{color:#ea580c}
+.role-line{font-size:clamp(18px,2.6vw,26px);font-weight:800;line-height:1.25}
+.role-line em{font-style:normal;color:var(--azure)} .role-line strong{color:#ea580c}
+.lede{font-size:17.5px;color:var(--muted);max-width:760px;margin:14px 0 0}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.stat b{font-family:Sora,sans-serif;font-size:28px;display:block;line-height:1}
+.stat span{font-size:13px;color:var(--muted);font-weight:700}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.badge{font-family:"JetBrains Mono",monospace;font-size:12.5px;font-weight:700;padding:8px 11px;border-radius:999px;border:1.5px solid}
+.b-azure{color:var(--azure);background:var(--azure-bg);border-color:#93c5fd}.b-aws{color:#9a3412;background:var(--aws-bg);border-color:#fdba74}
+.b-teal{color:#0f766e;background:var(--cicd-bg);border-color:#5eead4}.b-violet{color:#6d28d9;background:var(--ai-bg);border-color:#c4b5fd}
+@media(prefers-color-scheme:dark){.b-aws{color:#fdba74}.b-teal{color:#5eead4}.b-violet{color:#c4b5fd}.b-azure{color:#93c5fd}}
+section{padding:42px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+h2{font-family:Sora,sans-serif;font-size:clamp(26px,3.5vw,36px);letter-spacing:-.03em;line-height:1.05;margin:0}
+.sec-head p{color:var(--muted);margin:6px 0 0;max-width:620px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{color:var(--muted);margin:0}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pillar{border-radius:16px;padding:18px;border:1px solid var(--line)}
+.pillar h3{margin:0 0 6px;font-size:16px}.pillar p{font-size:14.5px;color:var(--muted);margin:0}
+.p-azure{background:var(--azure-bg)} .p-aws{background:var(--aws-bg)} .p-ai{background:var(--ai-bg)}
+/* Skill explorer */
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.search{flex:1;min-width:220px}
+.search input{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:999px;padding:12px 18px;font-size:16px;background:var(--card);color:var(--text);font-family:inherit}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filter-btn{min-height:40px;padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:800;font-size:13.5px;cursor:pointer;color:var(--text)}
+.filter-btn.active{background:#0f172a;color:#fff;border-color:#0f172a} @media(prefers-color-scheme:dark){.filter-btn.active{background:#fff;color:#0f172a}}
+.skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.skill-card{border-radius:18px;padding:20px;border:1px solid var(--line);background:var(--card);border-top:6px solid}
+.skill-card h3{margin:0 0 4px;font-size:17px;display:flex;justify-content:space-between;gap:10px}
+.skill-card h3 span{font-size:12px;font-family:"JetBrains Mono",monospace;opacity:.7}
+.skill-card .sub{font-size:13.5px;color:var(--muted);font-weight:700;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:13px;font-weight:700;padding:7px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);line-height:1.2}
+.chip.hl{background:#fef08a;color:#713f12;border-color:#fde047}
+.count-line{font-size:13px;color:var(--muted);font-weight:700;margin-top:12px}
+/* Timeline */
+.timeline{position:relative;margin-left:8px;padding-left:28px;border-left:3px solid var(--line)}
+.job{position:relative;padding:0 0 28px}
+.job::before{content:"";position:absolute;left:-39px;top:6px;width:19px;height:19px;border-radius:50%;background:var(--card);border:4px solid var(--azure)}
+.job:nth-child(2)::before{border-color:#ea580c}.job:nth-child(3)::before{border-color:#0891b2}.job:nth-child(4)::before{border-color:#7c3aed}.job:nth-child(5)::before{border-color:#059669}.job:nth-child(6)::before{border-color:#d97706}
+.job-head{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;justify-content:space-between}
+.job h3{margin:0;font-size:19px}
+.job .company{font-weight:800;color:var(--azure)} .job .dates{font-family:"JetBrains Mono",monospace;font-size:12.5px;font-weight:700;background:var(--bg2);border:1px solid var(--line);padding:6px 9px;border-radius:999px;white-space:nowrap}
+.job ul{margin:10px 0 0;padding-left:18px;color:var(--muted)} .job li{margin:5px 0} .job li::marker{color:var(--azure)}
+.job-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:12px;font-weight:800;padding:6px 8px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
+/* Certs */
+.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cert{border-radius:16px;padding:18px;border:1px solid var(--line);background:var(--card)}
+.cert .icon{font-size:26px;margin-bottom:8px}.cert h3{margin:0 0 4px;font-size:15.5px;line-height:1.35}.cert p{margin:0;color:var(--muted);font-size:13.5px;font-weight:700}
+.project{display:grid;grid-template-columns:1.2fr .8fr;gap:0;overflow:hidden;border-radius:20px;border:1px solid var(--line);background:#0f172a;color:#fff}
+.project-main{padding:28px}.project-main h3{margin:0 0 8px;font-size:24px;font-family:Sora,sans-serif}.project-main p{color:#cbd5e1;margin:0 0 16px}
+.project-side{background:linear-gradient(160deg,#0078D4,#7c3aed 55%,#ea580c);padding:28px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.project-side b{font-size:15px}.project-side span{font-size:13.5px;opacity:.92}
+.proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+.proj-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;border-top:6px solid}
+.proj-card h3{margin:0 0 4px;font-size:18px}
+.proj-card .repo{font-family:"JetBrains Mono",monospace;font-size:12.5px;font-weight:700;color:var(--muted);margin-bottom:10px}
+.proj-card p{color:var(--muted);margin:0 0 14px;font-size:15px}
+.proj-card .job-tags{margin:0 0 14px}
+.proj-link{font-weight:800;color:var(--azure);text-decoration:none;font-size:14.5px}
+.proj-link:hover{text-decoration:underline}
+.contact{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+footer{padding:28px 0 40px;color:var(--muted);font-size:13.5px}
+.hidden{display:none !important}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}.grid2,.skill-grid,.project,.contact-grid,.proj-grid{grid-template-columns:1fr}.pillars,.cert-grid{grid-template-columns:1fr}.nav{display:none}.hero{padding-top:28px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-in">
+  <div class="logo">TEJASHIVA<span>.</span>MEKAPOTHULA <i>///</i></div>
+  <nav class="nav" aria-label="Sections">
+    <a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#certs">Certifications</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-azure" style="min-height:42px;padding:9px 16px;font-size:14px" href="mailto:tejam3339@gmail.com">Hire Me →</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div class="eyebrow"><span class="dot"></span> Open to Senior DevOps / AI Platform Engineer roles • Texas, US</div>
+  <h1>Tejashiva<br><span class="blue">Mekapothula</span> <span class="orange">—</span></h1>
+  <p class="role-line">Senior Cloud DevOps <em>&amp; AI Platform Engineer</em><br>Azure • <strong>AWS</strong> • CI/CD • Kubernetes • GenAI</p>
+  <p class="lede">11+ years building and operating secure, scalable, highly available, high-traffic platforms across <strong>Azure and AWS</strong> — production GenAI deployments, CI/CD for ML &amp; LLM apps, RAG, vector databases, agentic workflows, and platform work across <strong>~10 business units</strong> at DentaQuest, a Sun Life Financial Company.</p>
+  <div class="hero-cta">
+    <a class="btn btn-primary" href="#experience">View Experience ↓</a>
+    <a class="btn btn-outline" href="https://github.com/tejashiva-m" target="_blank" rel="noopener">GitHub — @tejashiva-m ↗</a>
+    <a class="btn btn-outline" href="mailto:tejam3339@gmail.com">✉ tejam3339@gmail.com</a>
+    <a class="btn btn-outline" href="tel:+19133031637">☎ +1 (913) 303-1637</a>
+  </div>
+  <div class="badges" aria-label="Core badges">
+    <span class="badge b-azure">☁ Microsoft Azure</span><span class="badge b-aws">☁ Amazon AWS</span><span class="badge b-teal">⚙ CI/CD &amp; Configuration</span><span class="badge b-violet">🤖 GenAI • RAG • AI Agents</span><span class="badge b-azure">⎈ AKS / EKS / OpenShift</span><span class="badge b-aws">🏗 Terraform • CloudFormation</span>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>11+</b><span>Years Experience</span></div>
+    <div class="stat"><b>6</b><span>Roles • 2015 – Present</span></div>
+    <div class="stat"><b>10</b><span>Business Units Supported</span></div>
+    <div class="stat"><b>2 Clouds</b><span>Azure + AWS in Production</span></div>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <div class="sec-head"><div><div class="kicker" style="color:var(--azure)">What I Do</div><h2>I build the platform<br>behind AI apps.</h2></div><p>Not just pipelines — the full platform: cloud infrastructure, Kubernetes, secrets, monitoring, approvals, rollback, and the reliability discipline to run AI in production.</p></div>
+  <div class="pillars">
+    <div class="pillar p-azure"><h3>☁ Azure Platform</h3><p>AKS, Azure DevOps YAML pipelines, Terraform Enterprise, ARM, Key Vault, Sentinel, Azure ML &amp; Azure OpenAI — DEV / QAR / STAGE / PROD delivery done right.</p></div>
+    <div class="pillar p-aws"><h3>🟠 AWS Platform</h3><p>VPC, EC2, EKS / ECS, S3, RDS, DynamoDB, Lambda, CloudFront, Route 53, CloudFormation &amp; FinOps — customer-facing web &amp; API workloads at scale.</p></div>
+    <div class="pillar p-ai"><h3>🤖 AI Platform</h3><p>Production GenAI deployments, CI/CD for ML / LLM apps, RAG, embeddings, vector DBs, LangChain / LangGraph, Bedrock, MCP &amp; agentic workflows.</p></div>
+  </div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card"><h3>About Me</h3><p><strong style="color:var(--text)">Sr. Cloud DevOps &amp; AI Platform Engineer</strong> — Senior DevOps Engineer with 11 years operating large-scale, distributed, cloud-native systems in production across Azure and AWS — including AI/ML and agentic workloads. I define reliability through SLIs, SLOs, SLAs &amp; error budgets, build observability across metrics, tracing &amp; logging, and enforce least-privilege, RBAC, deploy approvals &amp; secrets management with security &amp; risk teams. Day-to-day I also use AI-assisted engineering — Terraform analysis, code generation &amp; PR reviews — with formatting, validation, security scanning &amp; plan reviews, approvals retained.</p></div>
+    <div class="card"><h3>🎯 Currently Building — FDE-Academy</h3><p>My public journey from Senior DevOps Engineer to Forward Deployed Engineer: production-grade AI apps in Python / FastAPI, AI agents &amp; RAG pipelines, system design notes, and backend engineering — building in public on GitHub.</p><p style="margin-top:12px"><a href="https://github.com/tejashiva-m/FDE-Academy" target="_blank" rel="noopener" style="font-weight:800;color:var(--azure)">github.com/tejashiva-m/FDE-Academy ↗</a></p></div>
+  </div>
+</div></section>
+
+<section id="skills" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <div class="sec-head"><div><div class="kicker" style="color:#ea580c">Full Keyword Profile — Search &amp; Filter</div><h2>Every skill. One place.</h2></div><p>Search any keyword — Azure, AWS, CI/CD, configuration, Kubernetes, RAG — or filter by colour category. This is the complete technical profile from my resume.</p></div>
+  <div class="toolbar"><div class="search"><input id="skillSearch" type="search" placeholder="🔍 Search keywords… try: Terraform, AKS, Jenkins, RAG, Key Vault" aria-label="Search skills"></div></div>
+  <div class="filters" id="filters">
+    <button class="filter-btn active" data-filter="all">All Categories</button>
+    <button class="filter-btn" data-filter="azure">🔵 Azure</button>
+    <button class="filter-btn" data-filter="aws">🟠 AWS</button>
+    <button class="filter-btn" data-filter="cicd">🟢 CI/CD &amp; Configuration</button>
+    <button class="filter-btn" data-filter="k8s">⎈ Containers &amp; K8s</button>
+    <button class="filter-btn" data-filter="ai">🟣 AI / GenAI / MLOps</button>
+    <button class="filter-btn" data-filter="sre">🔴 SRE &amp; Observability</button>
+    <button class="filter-btn" data-filter="code">💻 Languages &amp; Data</button>
+  </div>
+  <div class="skill-grid" id="skillGrid">
+
+    <article class="skill-card" data-cat="azure" style="border-top-color:var(--azure)"><h3>🔵 Microsoft Azure <span>AZURE</span></h3><div class="sub">Cloud • Platform • Networking • Security • Migration</div><div class="chips">
+      <span class="chip">Azure VMs</span><span class="chip">VNets</span><span class="chip">NSGs</span><span class="chip">Azure Storage</span><span class="chip">Azure Policy</span><span class="chip">Azure Migrate</span><span class="chip">Azure Backup</span><span class="chip">AKS</span><span class="chip">Azure Machine Learning</span><span class="chip">Azure OpenAI</span><span class="chip">Azure OpenSearch</span><span class="chip">Microsoft Sentinel</span><span class="chip">SIEM / SOAR</span><span class="chip">Azure Monitor</span><span class="chip">Log Analytics</span><span class="chip">Network Watcher</span><span class="chip">Service Health</span><span class="chip">Azure RBAC</span><span class="chip">Azure Key Vault</span><span class="chip">Terraform Enterprise</span><span class="chip">ARM Templates</span><span class="chip">HTTPS Ingress</span><span class="chip">TLS Certificates</span><span class="chip">Azure Data Factory</span><span class="chip">Data Lake</span><span class="chip">HDInsight</span>
+    </div></article>
+
+    <article class="skill-card" data-cat="azure" style="border-top-color:var(--azure)"><h3>🔵 Azure DevOps <span>ADO</span></h3><div class="sub">Pipelines • Repos • Releases • Configuration</div><div class="chips">
+      <span class="chip">Azure DevOps</span><span class="chip">YAML Pipelines</span><span class="chip">Classic Release Pipelines</span><span class="chip">Multi-Stage Pipelines</span><span class="chip">DEV / QAR / STAGE / PROD</span><span class="chip">Templates</span><span class="chip">Task Groups</span><span class="chip">Variable Groups</span><span class="chip">Service Connections</span><span class="chip">Approvals &amp; Approval Gates</span><span class="chip">Branch Policies</span><span class="chip">Agent Pools</span><span class="chip">Azure Repos</span><span class="chip">Artifacts</span><span class="chip">PR Validation</span><span class="chip">Stage Approvals</span><span class="chip">Environment Configuration</span><span class="chip">TFS / Team Foundation Server</span><span class="chip">Bitbucket Integration</span>
+    </div></article>
+
+    <article class="skill-card" data-cat="aws" style="border-top-color:var(--aws)"><h3>🟠 Amazon AWS <span>AWS</span></h3><div class="sub">Compute • Networking • Storage • Serverless • FinOps</div><div class="chips">
+      <span class="chip">EC2</span><span class="chip">VPC</span><span class="chip">Subnets</span><span class="chip">Route Tables</span><span class="chip">Security Groups</span><span class="chip">Network ACLs</span><span class="chip">NAT Gateways</span><span class="chip">IAM / IAM Roles</span><span class="chip">S3</span><span class="chip">EBS</span><span class="chip">RDS</span><span class="chip">DynamoDB</span><span class="chip">OpenSearch</span><span class="chip">Lambda</span><span class="chip">API Gateway</span><span class="chip">Amazon Connect</span><span class="chip">Amazon Lex</span><span class="chip">ECS</span><span class="chip">EKS</span><span class="chip">Elastic Load Balancing</span><span class="chip">Auto Scaling</span><span class="chip">CloudFront</span><span class="chip">Route 53</span><span class="chip">AWS Backup</span><span class="chip">Cost Explorer</span><span class="chip">FinOps / Rightsizing</span><span class="chip">CloudWatch</span><span class="chip">AWS Secrets Manager</span><span class="chip">CodeDeploy</span>
+    </div></article>
+
+    <article class="skill-card" data-cat="aws" style="border-top-color:var(--aws)"><h3>🟠 AWS IaC &amp; Automation <span>AWS-IAC</span></h3><div class="sub">Infrastructure as Code • CLI • SDK • Migration</div><div class="chips">
+      <span class="chip">CloudFormation</span><span class="chip">Terraform</span><span class="chip">AWS CLI</span><span class="chip">Boto3 / Boto SDK</span><span class="chip">Python Automation</span><span class="chip">VMware-to-AWS Migration</span><span class="chip">Multi-Subnet VPC Networking</span><span class="chip">Capacity Planning</span><span class="chip">Cost Optimization</span><span class="chip">Resource Utilization Review</span>
+    </div></article>
+
+    <article class="skill-card" data-cat="cicd" style="border-top-color:var(--cicd)"><h3>🟢 CI/CD &amp; Release Engineering <span>CI/CD</span></h3><div class="sub">Pipelines • Build • Release • Rollback • Change Control</div><div class="chips">
+      <span class="chip">Jenkins</span><span class="chip">GitHub Actions</span><span class="chip">GitLab CI/CD</span><span class="chip">Harness CI/CD</span><span class="chip">Azure DevOps</span><span class="chip">ArgoCD</span><span class="chip">Maven</span><span class="chip">Ant</span><span class="chip">Gradle</span><span class="chip">Nexus</span><span class="chip">JFrog Artifactory</span><span class="chip">SonarQube</span><span class="chip">Jenkins Controllers / Agents / Plugins</span><span class="chip">Build Triggers</span><span class="chip">Pipeline Jobs</span><span class="chip">Upstream &amp; Downstream Jobs</span><span class="chip">Automated Testing</span><span class="chip">Deployment Validation</span><span class="chip">Rollback Procedures</span><span class="chip">Release Management</span><span class="chip">Change Control</span><span class="chip">ServiceNow</span><span class="chip">Versioned Releases</span><span class="chip">SCM Polling &amp; Webhooks</span>
+    </div></article>
+
+    <article class="skill-card" data-cat="cicd" style="border-top-color:var(--cicd)"><h3>🟢 Configuration Management <span>CONFIG</span></h3><div class="sub">IaC • Environment Config • Templates • Secrets</div><div class="chips">
+      <span class="chip">Terraform</span><span class="chip">Terraform Enterprise</span><span class="chip">Terraform Workspaces &amp; State</span><span class="chip">AzureRM Provider Upgrades</span><span class="chip">CloudFormation</span><span class="chip">ARM Templates</span><span class="chip">Ansible</span><span class="chip">Ansible Playbooks</span><span class="chip">Chef</span><span class="chip">Environment Configuration</span><span class="chip">Variable Groups</span><span class="chip">Harness Connectors</span><span class="chip">Harness Input Sets</span><span class="chip">Runtime Parameters</span><span class="chip">Reusable Templates</span><span class="chip">Policy Checks</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">GitLab</span><span class="chip">Bitbucket</span><span class="chip">TFS</span><span class="chip">Jira</span>
+    </div></article>
+
+    <article class="skill-card" data-cat="k8s" style="border-top-color:var(--k8s)"><h3>⎈ Containers &amp; Kubernetes <span>K8S</span></h3><div class="sub">Orchestration • Ingress • Scaling • Cluster Ops</div><div class="chips">
+      <span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">AKS</span><span class="chip">EKS</span><span class="chip">OpenShift</span><span class="chip">Amazon ECS</span><span class="chip">Helm</span><span class="chip">Container Builds</span><span class="chip">Deployment Automation</span><span class="chip">HTTPS Ingress</span><span class="chip">TLS</span><span class="chip">Pod Scaling</span><span class="chip">Compute Scaling</span><span class="chip">Cluster Infrastructure</span><span class="chip">Node Monitoring</span><span class="chip">Prometheus</span><span class="chip">node-exporter</span><span class="chip">kube-state-metrics</span><span class="chip">Docker on EC2 / ECS / EKS</span>
+    </div></article>
+
+    <article class="skill-card" data-cat="ai" style="border-top-color:var(--ai)"><h3>🟣 AI Platform, GenAI &amp; Agents <span>AI</span></h3><div class="sub">LLM Apps • RAG • Agents • MLOps / LLMOps</div><div class="chips">
+      <span class="chip">Production GenAI Deployments</span><span class="chip">LLM-Powered Applications</span><span class="chip">LLM Integration</span><span class="chip">AI Agents</span><span class="chip">Agent Orchestration</span><span class="chip">Agentic Workflows</span><span class="chip">Multi-Agent Orchestration</span><span class="chip">Function / Tool Calling</span><span class="chip">RAG</span><span class="chip">Vector Databases</span><span class="chip">Embeddings</span><span class="chip">Prompt Engineering</span><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">MCP — Model Context Protocol</span><span class="chip">MCP Servers &amp; Clients</span><span class="chip">Custom MCP Tool Integration</span><span class="chip">Amazon Bedrock</span><span class="chip">Azure OpenAI</span><span class="chip">Azure Machine Learning</span><span class="chip">Vertex AI</span><span class="chip">MLOps</span><span class="chip">LLMOps</span><span class="chip">MLflow</span><span class="chip">Model / LLM Gateway</span><span class="chip">Guardrails</span><span class="chip">LangFuse</span><span class="chip">LangSmith</span><span class="chip">CI/CD for ML Models &amp; LLM Apps</span><span class="chip">FastAPI</span>
+    </div></article>
+
+    <article class="skill-card" data-cat="sre" style="border-top-color:var(--sre)"><h3>🔴 Monitoring, Observability &amp; SRE <span>SRE</span></h3><div class="sub">Metrics • Tracing • Logging • Reliability • Security</div><div class="chips">
+      <span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">Datadog</span><span class="chip">Dynatrace</span><span class="chip">CloudWatch</span><span class="chip">Azure Monitor</span><span class="chip">Log Analytics</span><span class="chip">Splunk</span><span class="chip">ELK</span><span class="chip">Nagios</span><span class="chip">Broadcom Monitoring</span><span class="chip">OpenTelemetry</span><span class="chip">SLIs / SLOs / SLAs</span><span class="chip">Error Budgets</span><span class="chip">Incident Command</span><span class="chip">On-Call</span><span class="chip">Runbooks</span><span class="chip">Root Cause Analysis</span><span class="chip">Load Testing — LoadRunner / k6 / JMeter</span><span class="chip">Chaos Engineering</span><span class="chip">Azure Chaos Studio</span><span class="chip">AWS Fault Injector</span><span class="chip">Disaster Recovery</span><span class="chip">Business Continuity</span><span class="chip">High Availability</span><span class="chip">Veracode</span><span class="chip">DevSecOps</span><span class="chip">Vulnerability Scanning</span><span class="chip">Patching &amp; Hardening</span>
+    </div></article>
+
+    <article class="skill-card" data-cat="code" style="border-top-color:var(--gold)"><h3>💻 Languages, Systems &amp; Data <span>CODE</span></h3><div class="sub">Scripting • OS • Databases • Data Platforms</div><div class="chips">
+      <span class="chip">Python</span><span class="chip">PowerShell</span><span class="chip">Bash</span><span class="chip">SQL</span><span class="chip">KQL</span><span class="chip">YAML</span><span class="chip">JSON</span><span class="chip">Java</span><span class="chip">C# / .NET</span><span class="chip">Go</span><span class="chip">Linux</span><span class="chip">Red Hat Linux</span><span class="chip">Windows Server</span><span class="chip">Amazon Linux</span><span class="chip">VMware</span><span class="chip">IIS</span><span class="chip">Apache</span><span class="chip">Tomcat</span><span class="chip">WebLogic</span><span class="chip">Active Directory</span><span class="chip">Group Policy</span><span class="chip">SQL Server</span><span class="chip">MySQL</span><span class="chip">Databricks</span><span class="chip">Snowflake</span><span class="chip">Kafka</span><span class="chip">Kickstart / RPM</span><span class="chip">Agile / Scrum</span><span class="chip">XP / Lean</span>
+    </div></article>
+
+  </div>
+  <p class="count-line" id="countLine"></p>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="sec-head"><div><div class="kicker" style="color:var(--k8s)">Career Timeline — Roles</div><h2>11 years. 6 roles.<br>Azure, AWS &amp; AI.</h2></div></div>
+  <div class="timeline">
+    <div class="job"><div class="job-head"><h3>Sr. Cloud DevOps / AI Platform Engineer — <span class="company">DentaQuest, A Sun Life Financial Company</span></h3><span class="dates">May 2023 – Present</span></div>
+      <ul><li>Operated <strong>production GenAI deployments</strong> end-to-end — model API connectivity, secure configuration, monitoring, post-deployment validation.</li><li>Automated <strong>CI/CD for ML models &amp; LLM apps</strong> with Azure DevOps, GitHub Actions &amp; Terraform — testing, approvals, validation, rollback.</li><li>Designed <strong>multi-stage Azure DevOps YAML pipelines for DEV, QAR, STAGE, PROD</strong> — variable groups, approval gates, environment-specific configs; delivery workflows across <strong>10 business units</strong> (Azure Repos + Bitbucket).</li><li>Built &amp; operated <strong>AWS infra for web/API workloads</strong> — VPC, IAM, EC2, ELB, Auto Scaling, S3, CloudFront, Route 53, Docker on EC2 / ECS / EKS; Harness CI/CD pipelines, connectors, input sets &amp; runtime parameters.</li><li>Terraform + CloudFormation, Key Vault / Secrets Manager / RBAC least-privilege, Veracode in CI/CD, Datadog / Broadcom / CloudWatch / Dynatrace monitoring, ServiceNow change control &amp; runbooks.</li></ul>
+      <div class="job-tags"><span class="tag">GenAI</span><span class="tag">Azure DevOps</span><span class="tag">AWS</span><span class="tag">Terraform</span><span class="tag">Harness</span><span class="tag">RAG</span><span class="tag">Datadog</span></div></div>
+
+    <div class="job"><div class="job-head"><h3>Sr. Azure Cloud Platform Engineer — <span class="company">OCC, Chicago, USA</span></h3><span class="dates">Aug 2021 – May 2023</span></div>
+      <ul><li>Implemented <strong>Docker &amp; AKS platform</strong> with secure networking, HTTPS ingress &amp; TLS; supported <strong>OpenShift &amp; Kubernetes</strong> deployments, cluster infra &amp; Azure DevOps jobs — Prometheus, node-exporter, kube-state-metrics.</li><li>Engineered Azure infra with <strong>Terraform Enterprise &amp; ARM templates</strong> — VMs, storage, networks, security groups; workspaces, state &amp; AzureRM provider upgrades.</li><li>Built Azure DevOps CI/CD for Java, .NET &amp; Node.js; consolidated release pipelines, Key Vault via libraries &amp; variable groups; Microsoft Sentinel SIEM/SOAR, Dynatrace, Azure Monitor / Log Analytics / Network Watcher, Veracode, Snowflake / Databricks / Kafka.</li></ul>
+      <div class="job-tags"><span class="tag">AKS</span><span class="tag">OpenShift</span><span class="tag">Terraform Enterprise</span><span class="tag">Sentinel</span><span class="tag">Prometheus</span></div></div>
+
+    <div class="job"><div class="job-head"><h3>Sr. Azure DevOps Cloud Engineer — <span class="company">Morgan Stanley, Atlanta, USA</span></h3><span class="dates">Jul 2019 – Jul 2021</span></div>
+      <ul><li>Azure DevOps build &amp; release workflows for maintenance, enhancement, bug-fix &amp; emergency releases; Terraform Enterprise &amp; ARM automation with workspaces &amp; policy checks.</li><li>Docker delivery workflows with GitHub + Azure DevOps; automation in Python, PowerShell, SQL &amp; KQL; Azure Data Factory, Data Lake, HDInsight &amp; Azure Machine Learning; Sentinel/SIEM, Ansible, Azure Monitor / Log Analytics.</li></ul>
+      <div class="job-tags"><span class="tag">Azure DevOps</span><span class="tag">Docker</span><span class="tag">Python</span><span class="tag">Ansible</span><span class="tag">Azure ML</span></div></div>
+
+    <div class="job"><div class="job-head"><h3>Site Reliability Engineer — <span class="company">Mastercard, St. Louis, USA</span></h3><span class="dates">Jun 2017 – Jun 2019</span></div>
+      <ul><li>Provisioned <strong>AWS infra with CloudFormation &amp; Terraform</strong> — VPC, EC2, S3, IAM, EBS, RDS, security groups, Auto Scaling; multi-subnet VPC, ACLs, NAT gateways, Route 53.</li><li>Containerized Java &amp; Node.js apps for <strong>EKS</strong> with pod &amp; compute scaling; Jenkins controllers / agents / plugins / triggers; Dynatrace + ServiceNow + Splunk + Jenkins; AWS CLI &amp; Python Boto SDK, Chef.</li></ul>
+      <div class="job-tags"><span class="tag">AWS</span><span class="tag">EKS</span><span class="tag">Jenkins</span><span class="tag">SRE</span><span class="tag">CloudFormation</span></div></div>
+
+    <div class="job"><div class="job-head"><h3>DevOps Engineer — <span class="company">Sodexo, Texas, USA</span></h3><span class="dates">May 2016 – May 2017</span></div>
+      <ul><li>Jenkins CI/CD with Git, GitLab, Jira, Maven &amp; Ant — builds, tests, artifact delivery, deployments; Docker test environments, webhooks, SCM polling, scheduled builds.</li><li>Ansible playbooks for WebLogic &amp; Tomcat configuration and WAR / JAR / EAR deployments; Nagios alerting automated with Python &amp; Ansible.</li></ul>
+      <div class="job-tags"><span class="tag">Jenkins</span><span class="tag">Ansible</span><span class="tag">Docker</span><span class="tag">Maven</span></div></div>
+
+    <div class="job"><div class="job-head"><h3>Build and Release Engineer — <span class="company">Mphasis Limited, India</span></h3><span class="dates">Apr 2015 – Apr 2016</span></div>
+      <ul><li>Jenkins workflows with Git, Maven, SonarQube &amp; Nexus — compilation, testing, code-quality, artifact delivery; upstream / downstream jobs, versioned releases, Artifactory, Jira.</li><li>Red Hat Linux provisioning with Kickstart &amp; RPM; patching, performance tuning, troubleshooting &amp; security hardening.</li></ul>
+      <div class="job-tags"><span class="tag">Jenkins</span><span class="tag">SonarQube</span><span class="tag">Nexus</span><span class="tag">Linux</span><span class="tag">Release Engineering</span></div></div>
+  </div>
+</div></section>
+
+<section id="certs" style="background:var(--bg2);border-top:1px solid var(--line)"><div class="wrap">
+  <div class="sec-head"><div><div class="kicker" style="color:var(--gold)">Credentials</div><h2>Certifications &amp; Education</h2></div></div>
+  <div class="cert-grid">
+    <div class="cert"><div class="icon">🏆</div><h3>Microsoft Certified: DevOps Engineer Expert</h3><p>Microsoft • Listed first — core credential</p></div>
+    <div class="cert"><div class="icon">☁️</div><h3>Microsoft Certified: Azure Administrator Associate</h3><p>Microsoft Azure</p></div>
+    <div class="cert"><div class="icon">🤖</div><h3>Microsoft Azure AI Essentials Professional Certificate</h3><p>Microsoft &amp; LinkedIn</p></div>
+    <div class="cert"><div class="icon">🧠</div><h3>Azure AI Essentials: Workloads &amp; Machine Learning on Azure</h3><p>Microsoft Azure AI</p></div>
+    <div class="cert"><div class="icon">⚡</div><h3>Copado AI: Copado Salesforce DevOps Certification</h3><p>Copado AI</p></div>
+    <div class="cert"><div class="icon">🎓</div><h3>Master's in Computer Science — 2021<br>Exec. PhD in IT (AI), In Progress</h3><p>Univ. of Central Missouri • Univ. of the Cumberlands</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="sec-head"><div><div class="kicker" style="color:var(--ai)">Featured Work</div><h2>Projects &amp; Building in Public</h2></div></div>
+  <div class="project">
+    <div class="project-main"><h3>🚀 FDE-Academy</h3><p>My public journey from Senior DevOps Engineer to Forward Deployed Engineer — Python, backend systems, FastAPI, system design, and production-grade AI applications.</p><a class="btn" style="background:#fff;color:#0f172a" href="https://github.com/tejashiva-m/FDE-Academy" target="_blank" rel="noopener">View on GitHub ↗</a><p style="margin-top:14px;font-size:13px">Also on GitHub: <em>system-design • ai-projects • backend-engineering • python-mastery • fde-bootcamp</em> — learning-in-public repos documenting Cloud → AI / FDE.</p></div>
+    <div class="project-side"><b>Python • FastAPI • Docker</b><span>Kubernetes • AI • Azure • AWS</span><span>RAG Pipelines • AI Agents • System Design</span><span>Production-Grade AI Applications</span></div>
+  </div>
+
+  <p style="color:var(--muted);margin:14px 0 0;font-size:14.5px;font-weight:700">The three repos below are ready locally and will go live once pushed to GitHub.</p>
+  <div class="proj-grid">
+    <article class="proj-card" style="border-top-color:var(--aws)">
+      <h3>🏗 Terraform AWS VPC + EKS</h3>
+      <div class="repo">terraform-aws-vpc-eks</div>
+      <p>Terraform AWS VPC + EKS: VPC 10.0.0.0/16 with public and private subnets across 2 AZs, EKS running in private subnets, least-privilege IAM, an S3 + DynamoDB state backend example, and GitHub Actions validation.</p>
+      <div class="job-tags"><span class="tag">Terraform</span><span class="tag">AWS</span><span class="tag">VPC</span><span class="tag">EKS</span><span class="tag">IAM</span><span class="tag">GitHub Actions</span></div>
+      <a class="proj-link" href="https://github.com/tejashiva-m/terraform-aws-vpc-eks" target="_blank" rel="noopener">github.com/tejashiva-m/terraform-aws-vpc-eks ↗</a>
+    </article>
+
+    <article class="proj-card" style="border-top-color:var(--azure)">
+      <h3>⚙ Azure DevOps Multi-Stage Pipeline</h3>
+      <div class="repo">azure-devops-multistage-pipeline</div>
+      <p>Azure DevOps multi-stage pipeline — DEV / QAR / STAGE / PROD: Build → DEV → QAR → STAGE → PROD with variable groups per environment, a PROD approval gate, Terraform plan / apply, AKS deploy, health-check validation, and a rollback path.</p>
+      <div class="job-tags"><span class="tag">Azure DevOps</span><span class="tag">YAML Pipelines</span><span class="tag">DEV / QAR / STAGE / PROD</span><span class="tag">Terraform</span><span class="tag">AKS</span><span class="tag">Approval Gates</span></div>
+      <a class="proj-link" href="https://github.com/tejashiva-m/azure-devops-multistage-pipeline" target="_blank" rel="noopener">github.com/tejashiva-m/azure-devops-multistage-pipeline ↗</a>
+    </article>
+
+    <article class="proj-card" style="border-top-color:var(--ai)">
+      <h3>🤖 GenAI RAG Demo with FastAPI</h3>
+      <div class="repo">genai-rag-fastapi</div>
+      <p>GenAI RAG demo with FastAPI: /health, /ingest, and /ask endpoints with hash-based embeddings labelled demo-only, plus Docker and CI — a small, honest RAG demo with no fake Bedrock / MCP claim.</p>
+      <div class="job-tags"><span class="tag">GenAI</span><span class="tag">RAG</span><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Docker</span><span class="tag">CI</span></div>
+      <a class="proj-link" href="https://github.com/tejashiva-m/genai-rag-fastapi" target="_blank" rel="noopener">github.com/tejashiva-m/genai-rag-fastapi ↗</a>
+    </article>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap contact-grid">
+  <div><div class="kicker" style="color:var(--azure)">Let's Connect</div><h2 style="margin-top:6px">Open to Senior DevOps /<br>AI Platform Engineer roles</h2><p style="color:var(--muted);margin:8px 0 0">Texas, US • Available to talk platforms, GenAI delivery, Azure / AWS, and CI/CD at scale.</p></div>
+  <div style="display:flex;flex-direction:column;gap:10px;min-width:260px">
+    <a class="btn btn-azure" href="mailto:tejam3339@gmail.com">✉ tejam3339@gmail.com</a>
+    <a class="btn btn-outline" href="https://github.com/tejashiva-m" target="_blank" rel="noopener">💻 github.com/tejashiva-m ↗</a>
+    <a class="btn btn-outline" href="tel:+19133031637">☎ +1 (913) 303-1637</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© Tejashiva Mekapothula — Senior Cloud DevOps and AI Platform Engineer • Texas, US • Azure • AWS • CI/CD • Kubernetes • GenAI &nbsp;|&nbsp; Profile keywords sourced directly from my resume — GenAI / MCP / Bedrock terms listed in Technical Skills &amp; Summary; production proof in GenAI deployments, CI/CD for ML/LLM apps, RAG &amp; agentic workflows.</div></footer>
+
+<script>
+(function(){
+  var input=document.getElementById('skillSearch');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.skill-card'));
+  var countLine=document.getElementById('countLine');
+  var activeFilter='all';
+  function update(){
+    var q=(input.value||'').trim().toLowerCase();
+    var visibleCards=0, visibleChips=0, totalChips=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var catOk=(activeFilter==='all'||cat===activeFilter);
+      var chips=Array.prototype.slice.call(card.querySelectorAll('.chip'));
+      var cardVisible=false;
+      chips.forEach(function(chip){
+        totalChips++;
+        var txt=chip.textContent.toLowerCase();
+        var match=!q||txt.indexOf(q)>-1;
+        chip.classList.toggle('hl', !!q && match);
+        if(match && catOk){ cardVisible=true; visibleChips++; }
+        chip.style.display=(match||!q)?'':'none';
+        if(q && !match) chip.style.display='none'; else chip.style.display='';
+      });
+      // if searching, hide chips that don't match; if not searching show all
+      if(q){ chips.forEach(function(c){ if(c.textContent.toLowerCase().indexOf(q)===-1) c.style.display='none'; else c.style.display=''; }); }
+      card.classList.toggle('hidden', !(catOk && (cardVisible||!q)));
+      if(catOk && (cardVisible||!q)) visibleCards++;
+    });
+    countLine.textContent = q ? ('Showing '+visibleChips+' matching keywords in '+visibleCards+' categories — search: "'+input.value.trim()+'"') : ('Showing all '+totalChips+' keywords across '+cards.length+' categories');
+  }
+  input.addEventListener('input', update);
+  document.getElementById('filters').addEventListener('click', function(e){
+    var btn=e.target.closest('.filter-btn'); if(!btn) return;
+    document.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active')});
+    btn.classList.add('active'); activeFilter=btn.getAttribute('data-filter'); update();
+  });
+  update();
+})();
+</script>
+</body>
+</html>
